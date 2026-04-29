@@ -1,0 +1,8 @@
+﻿Brain;TemporalLobe_R;TemporalLobe_L;Chiasm;Pituitary;MedullaOblongata;BrainStem;OpticNerve_R;OpticNerve_L;Eye_R;Eye_L;Lens_R;Lens_L;LacrimalGland_R;LacrimalGland_L;Cochlea_R;Cochlea_L;SpinalCord;Parotid_R;Parotid_L;Submandibular_R;Submandibular_L;Larynx;Esophagus;Mandible;OralCavity;Thyroid;PharynxConst;Pharynx;Lung_R;Lung_L;FemoralHead_R;FemoralHead_L;Bladder;BowelBag;Bowel;Rectum;AnalCanal;Penilebulb;Cerebellum;END
+;;;;;Medulla obl.;Brain stem;;;;;;;;;;;Spinal cord;;Parotid L;;;;Esophagus_Upper;;;;;;;;;;;;;;;PenileBulb;;
+;;;;;;BrainStem1;;;;;;;;;;;SpinalCord1;;;;;;Esophagus_upper;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;Lobe_temporal_R;Lobe_temporal_L;;;Brainstem;Brainstem;OpticNrv_R;OpticNrv_L;;;;;Glnd_Lacrimal_R;Glnd_Lacrimal_L;;;;;;Glnd_Submand_R;Glnd_Submand_L;Glottis;Esophagus_S;Bone_Mandible;Cavity_Oral;;;Oropharynx;;;Femur_Head_R;Femur_Head_L;;;;Anorectum;Anorectum;;Fossa_Posterior;
+;;;OpticChiasm_cnv;;Brainstem;Brainstem;OpticNrv_cnv_R;OpticNrv_cnv_L;;;;;Glnd_Lacrimal_R;Glnd_Lacrimal_L;;;SpinalCanal;;;Glnd_Submand_R;Glnd_Submand_L;Glottis;Esophagus_S;Bone_Mandible;Cavity_Oral;Glnd_Thyroid;Musc_Constrict;;;;Femur_R;Femur_L;;Bag_Bowel;Bowel_Small;;Rectum;PenileBulb;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;FemoralHead_R (DL);FemoralHead_L (DL);;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;FemoralHead_R;FemoralHead_L;;;;;;PenileBulb;;

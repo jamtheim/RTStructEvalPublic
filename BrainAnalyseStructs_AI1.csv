@@ -1,0 +1,18 @@
+Structure,Dice,Hausdorff 95% (Robust),AvgSurfaceDist,AvgSurfaceDist_GTtoPred,AvgSurfaceDist_PredtoGT,SurfaceDiceTolerance,SurfaceOverlapTolerance,SurfaceOverlapTolerance_GTtoPred,SurfaceOverlapTolerance_PredtoGT,volumeGT,volumePred,volumeGT_cut,volumePred_cut
+BrainStem
+Cerebellum
+Cochlea_L
+Cochlea_R
+Eye_L
+Eye_R
+LacrimalGland_L
+LacrimalGland_R
+Lens_L
+Lens_R
+OpticNerve_L
+OpticNerve_R
+OralCavity
+Parotid_L
+Parotid_R
+Pituitary
+TemporalLobe_L

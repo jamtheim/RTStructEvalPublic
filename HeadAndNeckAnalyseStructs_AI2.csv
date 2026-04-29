@@ -1,0 +1,27 @@
+Structure,Dice,Hausdorff 95% (Robust),AvgSurfaceDist,AvgSurfaceDist_GTtoPred,AvgSurfaceDist_PredtoGT,SurfaceDiceTolerance,SurfaceOverlapTolerance,SurfaceOverlapTolerance_GTtoPred,SurfaceOverlapTolerance_PredtoGT,volumeGT,volumePred,volumeGT_cut,volumePred_cut
+Brain
+BrainStem
+Chiasm
+Cochlea_L
+Cochlea_R
+Esophagus
+Eye_L
+Eye_R
+Larynx
+Lens_L
+Lens_R
+Lung_L
+Lung_R
+Mandible
+MedullaOblongata
+OpticNerve_L
+OpticNerve_R
+OralCavity
+Parotid_L
+Parotid_R
+PharynxConst
+Pituitary
+SpinalCord
+Submandibular_L
+Submandibular_R
+Thyroid

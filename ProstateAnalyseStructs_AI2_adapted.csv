@@ -1,0 +1,6 @@
+Structure,Dice,Hausdorff 95% (Robust),AvgSurfaceDist,AvgSurfaceDist_GTtoPred,AvgSurfaceDist_PredtoGT,SurfaceDiceTolerance,SurfaceOverlapTolerance,SurfaceOverlapTolerance_GTtoPred,SurfaceOverlapTolerance_PredtoGT,volumeGT,volumePred,volumeGT_cut,volumePred_cut
+Bladder
+FemoralHead_L
+FemoralHead_R
+Penilebulb
+Rectum
